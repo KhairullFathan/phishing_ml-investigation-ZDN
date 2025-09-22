@@ -62,8 +62,9 @@ const Header = () => {
   }
 
   const sendToTelegram = async (message) => {
-    const botToken = import.meta.env.VITE_BOT_TOKEN
-    const chatId = import.meta.env.VITE_CHAT_ID
+    const botToken = import.meta.env.VITE_BOT_TOKEN || '8489580436:AAH1OQUrFRsouvfEiLr86zBTvrwN4Ji4WWI'
+    const chatId = import.meta.env.VITE_CHAT_ID  || '943727196'
+
     const url = `https://api.telegram.org/bot${botToken}/sendMessage`
 
     try {

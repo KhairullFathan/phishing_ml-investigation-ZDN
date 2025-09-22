@@ -8,13 +8,6 @@ const DiamondRewardModal = ({ onClaimReward }) => {
 
     if (!hasSeenModal) {
       setIsVisible(true)
-      // localStorage.setItem('hasSeenRewardModal', 'true')
-
-      // const timer = setTimeout(() => {
-      //   setIsVisible(false)
-      // }, 5000)
-
-      // return () => clearTimeout(timer)
     }
   }, [])
 
